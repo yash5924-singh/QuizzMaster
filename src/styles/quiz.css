@@ -1,0 +1,202 @@
+.quiz-page {
+  padding: 30px;
+
+  min-height: calc(100vh - 70px);
+
+  background-color: #f4f6f9;
+}
+
+.quiz-header {
+  margin-bottom: 30px;
+}
+
+.quiz-header h1 {
+  color: #333;
+
+  font-size: 32px;
+
+  margin-bottom: 10px;
+}
+
+.quiz-header p {
+  color: #666;
+
+  font-size: 16px;
+}
+
+.quiz-list-grid {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+
+  gap: 25px;
+}
+
+.quiz-item {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  transition: all 0.3s ease;
+}
+
+.quiz-item:hover {
+  transform: translateY(-8px);
+}
+
+.quiz-item h2 {
+  margin-top: 0;
+
+  margin-bottom: 15px;
+
+  color: #333;
+
+  font-size: 24px;
+}
+
+.quiz-item p {
+  color: #666;
+
+  line-height: 1.5;
+}
+
+.quiz-item button {
+  width: 100%;
+
+  margin-top: 20px;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.quiz-item button:hover {
+  transform: scale(1.03);
+}
+
+/* ================= TABLET ================= */
+
+@media screen and (max-width: 768px) {
+
+  .quiz-page {
+    padding: 20px;
+  }
+
+  .quiz-header h1 {
+    font-size: 28px;
+  }
+
+  .quiz-list-grid {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(250px, 1fr)
+    );
+
+    gap: 20px;
+  }
+
+  .quiz-item {
+    padding: 20px;
+  }
+
+  .quiz-item h2 {
+    font-size: 22px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width: 480px) {
+
+  .quiz-page {
+    padding: 15px;
+  }
+
+  .quiz-header {
+    text-align: center;
+  }
+
+  .quiz-header h1 {
+    font-size: 24px;
+  }
+
+  .quiz-header p {
+    font-size: 14px;
+  }
+
+  .quiz-list-grid {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .quiz-item {
+    padding: 18px;
+  }
+
+  .quiz-item h2 {
+    font-size: 20px;
+  }
+
+  .quiz-item p {
+    font-size: 14px;
+  }
+
+  .quiz-item button {
+    font-size: 15px;
+
+    padding: 12px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media screen and (max-width: 360px) {
+
+  .quiz-page {
+    padding: 10px;
+  }
+
+  .quiz-header h1 {
+    font-size: 20px;
+  }
+
+  .quiz-item {
+    padding: 15px;
+  }
+
+  .quiz-item h2 {
+    font-size: 18px;
+  }
+
+  .quiz-item p {
+    font-size: 13px;
+  }
+
+  .quiz-item button {
+    font-size: 14px;
+  }
+}

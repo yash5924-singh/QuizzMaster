@@ -1,0 +1,305 @@
+.attempt-container {
+  padding: 30px;
+  min-height: calc(100vh - 70px);
+  background-color: #f4f6f9;
+}
+
+.attempt-header {
+  margin-bottom: 30px;
+}
+
+.attempt-header h1{
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.question-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.question-card h2 {
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.options-container {
+  display: grid;
+  gap: 15px;
+}
+
+.option-btn {
+  padding: 15px;
+  border: 2px solid #667eea;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.option-btn:hover {
+  background: #667eea;
+  color: white;
+  transform: translateX(5px);
+}
+
+.option-btn.selected {
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+  color: white;
+  border-color: #667eea;
+}
+
+.quiz-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.quiz-navigation button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.quiz-navigation button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.timer {
+  color: #e53935;
+  margin: 15px 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* ========= QUESTION POPUP ========= */
+
+.palette-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 5000;
+}
+
+.palette-modal{
+  width: 70%;
+  max-width: 900px;
+  height: 70vh;
+
+  background: white;
+  border-radius: 15px;
+
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+.palette-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.close-btn{
+  border:none;
+  background:red;
+  color:white;
+
+  width:40px;
+  height:40px;
+
+  border-radius:50%;
+  cursor:pointer;
+  font-size:18px;
+}
+
+.palette-grid{
+  flex:1;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fill,minmax(60px,1fr));
+
+  gap:12px;
+
+  overflow-y:auto;
+
+  padding-right:10px;
+}
+
+.question-number{
+  height:55px;
+  border:none;
+  border-radius:10px;
+
+  color:white;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.question-number:hover{
+  transform:scale(1.05);
+}
+
+.attempted{
+  background:#28a745;
+}
+
+.not-attempted{
+  background:#6c757d;
+}
+
+.current{
+  background:#0d6efd !important;
+  border:3px solid #000;
+  transform:scale(1.05);
+}
+
+/* ========= TABLET ========= */
+
+@media screen and (max-width:992px){
+
+  .attempt-container{
+    padding:20px;
+  }
+
+  .palette-modal{
+    width:85%;
+    height:75vh;
+  }
+
+  .question-card{
+    padding:25px;
+  }
+}
+
+/* ========= MOBILE ========= */
+
+@media screen and (max-width:768px){
+
+  .attempt-container{
+    padding:15px;
+  }
+
+  .attempt-header{
+    text-align:center;
+  }
+
+  .attempt-header h1{
+    font-size:24px;
+  }
+
+  .timer{
+    font-size:18px;
+  }
+
+  .question-card{
+    padding:20px;
+  }
+
+  .question-card h2{
+    font-size:20px;
+  }
+
+  .option-btn{
+    padding:12px;
+    font-size:14px;
+  }
+
+  .quiz-navigation{
+    flex-direction:column;
+  }
+
+  .quiz-navigation button{
+    width:100%;
+  }
+
+  .palette-modal{
+    width:95%;
+    height:80vh;
+    padding:15px;
+  }
+
+  .palette-grid{
+    grid-template-columns:
+    repeat(auto-fill,minmax(50px,1fr));
+  }
+
+  .question-number{
+    height:45px;
+    font-size:14px;
+  }
+}
+
+/* ========= SMALL MOBILE ========= */
+
+@media screen and (max-width:480px){
+
+  .attempt-container{
+    padding:10px;
+  }
+
+  .attempt-header h1{
+    font-size:20px;
+  }
+
+  .question-card{
+    padding:15px;
+  }
+
+  .question-card h2{
+    font-size:18px;
+  }
+
+  .option-btn{
+    font-size:13px;
+    padding:10px;
+  }
+
+  .palette-modal{
+    width:98%;
+    height:85vh;
+  }
+
+  .question-number{
+    height:40px;
+    font-size:12px;
+  }
+
+  .close-btn{
+    width:35px;
+    height:35px;
+    font-size:16px;
+  }
+}

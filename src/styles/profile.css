@@ -1,0 +1,232 @@
+.profile-container {
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+}
+
+.profile-title {
+  text-align: center;
+
+  color: white;
+
+  margin-bottom: 30px;
+
+  font-size: 32px;
+}
+
+.profile-card {
+  width: 90%;
+  max-width: 700px;
+
+  margin: auto;
+
+  background: white;
+
+  border-radius: 15px;
+
+  padding: 30px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.profile-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+
+  min-width: 80px;
+
+  border-radius: 50%;
+
+  background: #764ba2;
+
+  color: white;
+
+  font-size: 32px;
+
+  font-weight: bold;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-info {
+  margin-top: 20px;
+}
+
+.profile-info p {
+  margin: 10px 0;
+
+  font-size: 17px;
+
+  word-break: break-word;
+}
+
+.result-section {
+  width: 90%;
+  max-width: 700px;
+
+  margin: 30px auto;
+}
+
+.result-section h2 {
+  color: white;
+
+  margin-bottom: 15px;
+}
+
+.result-card {
+  background: white;
+
+  padding: 18px;
+
+  border-radius: 12px;
+
+  margin-bottom: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.result-card h3 {
+  color: #764ba2;
+
+  margin-bottom: 10px;
+}
+
+.result-card p {
+  margin: 5px 0;
+}
+
+/* ================= TABLET ================= */
+
+@media screen and (max-width: 768px) {
+
+  .profile-container {
+    padding: 25px;
+  }
+
+  .profile-title {
+    font-size: 28px;
+  }
+
+  .profile-card {
+    width: 100%;
+
+    padding: 25px;
+  }
+
+  .profile-header {
+    gap: 15px;
+  }
+
+  .profile-avatar {
+    width: 70px;
+    height: 70px;
+
+    min-width: 70px;
+
+    font-size: 28px;
+  }
+
+  .profile-info p {
+    font-size: 16px;
+  }
+
+  .result-section {
+    width: 100%;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width: 480px) {
+
+  .profile-container {
+    padding: 15px;
+  }
+
+  .profile-title {
+    font-size: 24px;
+  }
+
+  .profile-card {
+    width: 100%;
+
+    padding: 20px;
+  }
+
+  .profile-header {
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .profile-avatar {
+    width: 65px;
+    height: 65px;
+
+    min-width: 65px;
+
+    font-size: 24px;
+  }
+
+  .profile-info {
+    margin-top: 15px;
+  }
+
+  .profile-info p {
+    font-size: 14px;
+  }
+
+  .result-card {
+    padding: 15px;
+  }
+
+  .result-card h3 {
+    font-size: 18px;
+  }
+
+  .result-card p {
+    font-size: 14px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media screen and (max-width: 360px) {
+
+  .profile-title {
+    font-size: 20px;
+  }
+
+  .profile-card {
+    padding: 15px;
+  }
+
+  .profile-avatar {
+    width: 55px;
+    height: 55px;
+
+    min-width: 55px;
+
+    font-size: 20px;
+  }
+
+  .profile-info p {
+    font-size: 13px;
+  }
+}

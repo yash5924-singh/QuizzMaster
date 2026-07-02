@@ -1,0 +1,332 @@
+* {
+  box-sizing: border-box;
+}
+
+.auth-container {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2,
+    #6b73ff
+  );
+
+  padding: 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+  animation: fadeIn 0.8s ease;
+}
+
+.auth-title {
+  text-align: center;
+
+  color: white;
+
+  font-size: 36px;
+
+  margin-bottom: 10px;
+}
+
+.auth-title span {
+  color: #ffd700;
+}
+
+.auth-subtitle {
+  text-align: center;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  margin-bottom: 30px;
+
+  font-size: 15px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  width: 100%;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+
+  position: relative;
+}
+
+.input-group label {
+  color: white;
+
+  margin-bottom: 8px;
+
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  outline: none;
+
+  font-size: 16px;
+
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  transform: scale(1.02);
+
+  box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+/* Password */
+
+.password-wrapper {
+  position: relative;
+
+  width: 100%;
+}
+
+.password-input {
+  width: 100%;
+
+  padding: 14px;
+  padding-right: 50px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+.eye-btn {
+  position: absolute;
+
+  top: 50%;
+  right: 15px;
+
+  transform: translateY(-50%);
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  color: #666;
+
+  font-size: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+}
+
+.eye-btn:hover {
+  color: #222;
+}
+
+/* Button */
+
+.auth-btn {
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #ffd700;
+
+  color: #333;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  transform: translateY(-3px);
+
+  background: #ffca28;
+}
+
+.auth-footer {
+  text-align: center;
+
+  color: white;
+
+  margin-top: 25px;
+
+  font-size: 15px;
+}
+
+.auth-footer a {
+  color: #ffd700;
+
+  margin-left: 5px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* NEW: Validation error */
+
+.input-error {
+  color: #ff4d4d;
+
+  font-size: 13px;
+
+  margin-top: 5px;
+
+  font-weight: 500;
+}
+
+/* ================= TABLET ================= */
+
+@media screen and (max-width: 768px) {
+
+  .auth-container {
+    padding: 20px;
+  }
+
+  .auth-card {
+    max-width: 500px;
+
+    padding: 30px;
+  }
+
+  .auth-title {
+    font-size: 32px;
+  }
+
+  .auth-subtitle {
+    font-size: 14px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width: 480px) {
+
+  .auth-container {
+    padding: 15px;
+  }
+
+  .auth-card {
+    width: 100%;
+
+    padding: 25px 20px;
+  }
+
+  .auth-title {
+    font-size: 28px;
+  }
+
+  .auth-subtitle {
+    font-size: 14px;
+
+    margin-bottom: 20px;
+  }
+
+  .input-group input,
+  .password-input {
+    font-size: 14px;
+
+    padding: 12px;
+
+    padding-right: 45px;
+  }
+
+  .auth-btn {
+    width: 100%;
+
+    font-size: 16px;
+
+    padding: 12px;
+  }
+
+  .eye-btn {
+    font-size: 16px;
+  }
+
+  .auth-footer {
+    font-size: 14px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media screen and (max-width: 360px) {
+
+  .auth-card {
+    padding: 20px 15px;
+  }
+
+  .auth-title {
+    font-size: 24px;
+  }
+
+  .input-group input,
+  .password-input {
+    font-size: 13px;
+  }
+
+  .auth-btn {
+    font-size: 15px;
+  }
+}
