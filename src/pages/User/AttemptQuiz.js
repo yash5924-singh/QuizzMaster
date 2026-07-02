@@ -43,7 +43,7 @@ function AttemptQuiz() {
       }));
 
       const response = await axios.post(
-        `https://quizmaster-backend.onrender.com/api/quizzes/${id}/submit`,
+        `https://quizzmaster-backend-xf7q.onrender.com/api/quizzes/${id}/submit`,
         {
           answers: formattedAnswers,
         },
@@ -88,7 +88,7 @@ function AttemptQuiz() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          `https://quizmaster-backend.onrender.com/api/quizzes/${id}`,
+          `https://quizzmaster-backend-xf7q.onrender.com/api/quizzes/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,

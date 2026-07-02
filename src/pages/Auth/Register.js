@@ -66,7 +66,7 @@ function Register() {
     try {
       // Register API call
       const response = await axios.post(
-        "https://quizmaster-backend.onrender.com/api/users/register",
+        "https://quizzmaster-backend-xf7q.onrender.com/api/users/register",
         {
           fullName,
           email,

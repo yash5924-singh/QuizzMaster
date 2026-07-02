@@ -54,7 +54,7 @@ function Login() {
     try {
       // Backend Login API call
       const response = await axios.post(
-        "https://quizmaster-backend.onrender.com/api/users/login",
+        "https://quizzmaster-backend-xf7q.onrender.com/api/users/login",
         {
           email,
           password,

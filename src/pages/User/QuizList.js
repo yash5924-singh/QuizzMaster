@@ -27,7 +27,7 @@ const [loading, setLoading] = useState(true);
 
       // Backend API call
       const response = await axios.get(
-        "https://quizmaster-backend.onrender.com/api/quizzes",
+        "https://quizzmaster-backend-xf7q.onrender.com/api/quizzes",
         {
           headers: {
             Authorization: `Bearer ${token}`,

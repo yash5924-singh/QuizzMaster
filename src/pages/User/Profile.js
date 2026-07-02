@@ -15,7 +15,7 @@ function Profile() {
 
         // Profile API
         const profileResponse = await axios.get(
-          "https://quizmaster-backend.onrender.com/api/users/profile",
+          "https://quizzmaster-backend-xf7q.onrender.com/api/users/profile",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -27,7 +27,7 @@ function Profile() {
 
         // Result API
         const resultResponse = await axios.get(
-          "https://quizmaster-backend.onrender.com/api/results/my-results",
+          "https://quizzmaster-backend-xf7q.onrender.com/api/results/my-results",
           {
             headers: {
               Authorization: `Bearer ${token}`,
