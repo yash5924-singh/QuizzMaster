@@ -25,7 +25,7 @@ function Dashboard() {
       try {
         const token = localStorage.getItem("token");
 
-        const response = await axios.get("http://localhost:5000/api/quizzes", {
+        const response = await axios.get("https://quizmaster-backend.onrender.com/api/quizzes", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -42,7 +42,7 @@ function Dashboard() {
         const token = localStorage.getItem("token");
 
         const response = await axios.get(
-          "http://localhost:5000/api/results/my-results",
+          "https://quizmaster-backend.onrender.com/api/results/my-results",
           {
             headers: {
               Authorization: `Bearer ${token}`,
