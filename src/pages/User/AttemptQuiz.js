@@ -67,6 +67,16 @@ function AttemptQuiz() {
     }
   };
 
+    useEffect(() => {
+  window.scrollTo({
+    top: 0,
+    left: 0,
+    behavior: "instant",
+  });
+}, []);
+
+
+
   useEffect(() => {
     const timer = setInterval(() => {
       setTimeLeft((prev) => {
